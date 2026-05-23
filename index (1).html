@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Bloxigarg</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .pet {
+            width: 200px;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        a {
+            color: #4af;
+            font-size: 18px;
+            display: block;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bloxigarg – Random Pet Generator</h1>
+    <p>Klikni na tlačítko a dostaneš náhodného peta!</p>
+
+    <img id="petImage" class="pet" src="" alt="Pet">
+
+    <br>
+    <button onclick="generatePet()">Vygenerovat peta</button>
+
+    <a href="https://github.com/pickadominik82-del/Bloxigarg" target="_blank">
+        Otevřít repozitář na GitHubu
+    </a>
+
+    <script>
+        const pets = [
+            "pet1.png",
+            "pet2.png",
+            "pet3.png",
+            "pet4.png"
+        ];
+
+        function generatePet() {
+            const random = pets[Math.floor(Math.random() * pets.length)];
+            document.getElementById("petImage").src = random;
+        }
+    </script>
+</body>
+</html>
